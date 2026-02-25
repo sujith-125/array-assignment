@@ -1,0 +1,25 @@
+1. Write a program to print elements of 1D array in reverse order:
+   input: {1,2,3,4,5}    output: {5,4,3,2,1}
+	public static void main(String[] args) {
+int [] a= {1,2,3,4,5};
+System.out.println(" ");
+for(int i=a.length -1;i>=0;i--) {
+System.out.print(a[i]+"");
+	}
+
+	}}
+2. Write a program using for-each loop to print characters from an array: 
+  public class charc {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+char[] name  = {'s','u','j','i','t','h'};
+System.out.print(" character :");
+	
+for(char ch: name) {
+	System.out.print(ch +"");
+}
+}
+}
+otuput:
+ character :sujith
